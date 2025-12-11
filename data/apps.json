@@ -1,0 +1,10 @@
+{
+  "apps": {
+    "chrome": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "vlc": "C:/Program Files/VideoLAN/VLC/vlc.exe",
+    "brave": "C:/Program Files/BraveSoftware/Brave-Browser/Application/brave.exe",
+    "vs code": "C:/Users/trnar/AppData/Local/Programs/Microsoft VS Code/Code.exe",
+    "calculator": "C:/Windows/System32/calc.exe"
+  },
+  "chrome": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+}

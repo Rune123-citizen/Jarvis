@@ -1,0 +1,7 @@
+speechrecognition
+pyaudio
+pyttsx3
+google-generativeai
+python-dotenv
+psutil
+screen_brightness_control

@@ -1,0 +1,15 @@
+JARVIS STARTED (log test)
+JARVIS: Jarvis online.
+JARVIS: Say 'Jarvis' to wake me.
+  File "C:\Users\trnar\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "C:\Users\trnar\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\trnar\jarvis\core\audio.py", line 100, in start_listening
+    heard = listen(timeout=6, phrase_time_limit=4)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\trnar\jarvis\core\audio.py", line 54, in listen
+      File "C:\Users\trnar\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f3a4' in position 0: character maps to <undefined>
